@@ -85,7 +85,7 @@ PRODUCT_CERTIFICATE_OVERRIDES += \
     ServiceWifiResources:com.android.wifi.resources.certificate.override \
     WifiDialog:com.android.wifi.dialog.certificate.override
 
-PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/keys/Anshuman_Ahirwar
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/keys/ectowyy
 PRODUCT_EXTRA_RECOVERY_KEYS :=
 PRODUCT_MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES := $(dir $(PRODUCT_DEFAULT_DEV_CERTIFICATE))
-PRODUCT_SYSTEM_PROPERTIES += ro.build.display.id=$(BUILD_ID).$(BUILD_NUMBER)-signed-with-Anshuman_Ahirwar_key
+PRODUCT_SYSTEM_PROPERTIES += ro.build.display.id=$(BUILD_ID).$(BUILD_NUMBER)-signed-with-ectowyy_key
