@@ -8,7 +8,7 @@ git clone https://github.com/ectowy/vendor_lineage-priv_keys.git vendor/lineage-
 ## Put this in your lineage_codename.mk
 
 ```bash
-cd device/nothing/Tetris/lineage_Tetris.mk
+nano device/nothing/Tetris/lineage_Tetris.mk
 ```
 
 ```bash
